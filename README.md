@@ -53,7 +53,7 @@ My research focuses on **applied machine learning**, with interests in **informa
 
 ### 🔐 ML Vulnerability Detection
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=saniaqamar81-glitch&repo=ml-vulnerability-detection&title_color=A78BFA&icon_color=7C3AED&text_color=E9D5FF&border_color=A78BFA&bg_color=1A102E)](https://github.com/saniaqamar81-glitch/ml-vulnerability-detection)
+[![Repo Card](https://opengraph.githubassets.com/1/saniaqamar81-glitch/ml-vulnerability-detection)](https://github.com/saniaqamar81-glitch/ml-vulnerability-detection)
 
 LLM-based software vulnerability detection research, with a TF-IDF + Logistic Regression classifier demo for labeling code snippets as vulnerable or safe.
 
@@ -62,7 +62,7 @@ LLM-based software vulnerability detection research, with a TF-IDF + Logistic Re
 
 ### 🛠️ Software Re-Engineering Toolkit
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=saniaqamar81-glitch&repo=software-reengineering-toolkit&title_color=A78BFA&icon_color=7C3AED&text_color=E9D5FF&border_color=A78BFA&bg_color=1A102E)](https://github.com/saniaqamar81-glitch/software-reengineering-toolkit)
+[![Repo Card](https://opengraph.githubassets.com/1/saniaqamar81-glitch/software-reengineering-toolkit)](https://github.com/saniaqamar81-glitch/software-reengineering-toolkit)
 
 Legacy system re-engineering and refactoring toolkit — an AST-based Python analyzer that measures function length, cyclomatic complexity, and nesting to flag refactoring candidates.
 
@@ -71,7 +71,7 @@ Legacy system re-engineering and refactoring toolkit — an AST-based Python ana
 
 ### 📊 Data Mining Experiments
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=saniaqamar81-glitch&repo=data-mining-experiments&title_color=A78BFA&icon_color=7C3AED&text_color=E9D5FF&border_color=A78BFA&bg_color=1A102E)](https://github.com/saniaqamar81-glitch/data-mining-experiments)
+[![Repo Card](https://opengraph.githubassets.com/1/saniaqamar81-glitch/data-mining-experiments)](https://github.com/saniaqamar81-glitch/data-mining-experiments)
 
 Data mining experiments in Python — KMeans clustering, pattern discovery, and applied ML demos with reproducible starter code.
 
@@ -113,11 +113,11 @@ Data mining experiments in Python — KMeans clustering, pattern discovery, and 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saniaqamar81-glitch&show_icons=true&title_color=A78BFA&icon_color=7C3AED&text_color=E9D5FF&border_color=A78BFA&bg_color=1A102E" alt="GitHub Stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saniaqamar81-glitch&theme=tokyonight" alt="GitHub Stats" />
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=saniaqamar81-glitch&background=1A102E&border=A78BFA&ring=7C3AED&fire=A78BFA&currStreakLabel=E9D5FF&sideLabels=E9D5FF&dates=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saniaqamar81-glitch&layout=compact&title_color=A78BFA&text_color=E9D5FF&border_color=A78BFA&bg_color=1A102E" alt="Top Languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saniaqamar81-glitch&theme=tokyonight" alt="Top Languages" />
 
-![Trophy](https://github-profile-trophy.vercel.app/?username=saniaqamar81-glitch&theme=radical&no-frame=false&no-bg=false&margin-w=10&row=1&column=6)
+![Trophy](https://github-trophies.vercel.app/?username=saniaqamar81-glitch&theme=radical&row=1&column=6&margin-w=10)
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=saniaqamar81-glitch&bg_color=1a102e&color=e9d5ff&line=a78bfa&point=7c3aed&area=true&area_color=7c3aed&hide_border=true)
 
