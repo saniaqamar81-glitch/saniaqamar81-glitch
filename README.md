@@ -15,16 +15,13 @@
 
 ## 👩‍🏫 About Me
 
-I serve as a **Lecturer in Software Engineering** at the **University of Management and Technology (UMT), Lahore, Pakistan**, a position I have held since **2024**. I hold an **MS in Computer Science** from **COMSATS University Islamabad** and a **BS in Software Engineering** from the **University of Sargodha**.
+I serve as a **Lecturer in Software Engineering** at the **University of Management and Technology (UMT), Lahore, Pakistan**, a position I have held since **2024**.
 
 My research focuses on **applied machine learning**, with particular interests in **information security**, **quantum computation**, **natural language processing (NLP)**, **generative AI**, and **data mining**. I have co-authored two publications, and three additional manuscripts are currently under submission.
 
-- 🎓 **MS in Computer Science** — COMSATS University Islamabad
-- 🎓 **BS in Software Engineering** — University of Sargodha
 - 👩‍🏫 **Current Position:** Lecturer, Department of Software Engineering, University of Management and Technology (UMT), Lahore (since 2024)
 - 📚 **Teaching Areas:** Digital Logic Design, Object-Oriented Programming, Data Structures, and Software Engineering
 - 🔬 **Research Interests:** Applied Machine Learning, Information Security, Quantum Computation, Data Mining, Natural Language Processing, and Generative AI
-- 🎯 **Academic Goal:** To pursue doctoral research (PhD) in Cyber Science and Engineering
 
 ---
 
@@ -101,7 +98,6 @@ Data mining experiments in Python — KMeans clustering, pattern discovery, and 
 | | |
 |---|---|
 | **Current Role** | Lecturer, Software Engineering — UMT Lahore (since 2024) |
-| **Education** | MS Computer Science, COMSATS University Islamabad; BS Software Engineering, University of Sargodha |
 | **Skills** | Python, Machine Learning, NLP, Generative AI, HTML, CSS, JavaScript, C++ |
 | **Teaching** | Digital Logic Design, OOP, Data Structures, Software Engineering |
 | **Research** | Applied ML, Information Security, Quantum Computation, Data Mining |
