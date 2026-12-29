@@ -96,12 +96,12 @@ Data mining experiments in Python — KMeans clustering, pattern discovery, and 
 
 ---
 
-## 📋 CV Summary
+## 📋 Curriculum Vitae Summary
 
 | | |
 |---|---|
 | **Current Role** | Lecturer, Software Engineering — UMT Lahore (since 2024) |
-| **Education** | MS Computer Science, COMSATS University Islamabad (3.36/4.0); BS Software Engineering, University of Sargodha (3.26/4.0) |
+| **Education** | MS Computer Science, COMSATS University Islamabad; BS Software Engineering, University of Sargodha |
 | **Skills** | Python, Machine Learning, NLP, Generative AI, HTML, CSS, JavaScript, C++ |
 | **Teaching** | Digital Logic Design, OOP, Data Structures, Software Engineering |
 | **Research** | Applied ML, Information Security, Quantum Computation, Data Mining |
