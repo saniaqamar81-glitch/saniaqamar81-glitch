@@ -113,9 +113,9 @@ Data mining experiments in Python — KMeans clustering, pattern discovery, and 
 
 <div align="center">
 
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saniaqamar81-glitch&theme=tokyonight" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=saniaqamar81-glitch&background=1A102E&border=A78BFA&ring=7C3AED&fire=A78BFA&currStreakLabel=E9D5FF&sideLabels=E9D5FF&dates=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saniaqamar81-glitch&theme=tokyonight" alt="Top Languages" />
+<img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saniaqamar81-glitch&theme=tokyonight" alt="GitHub Stats" />
+<img width="270" src="https://github-readme-streak-stats.herokuapp.com/?user=saniaqamar81-glitch&background=1A102E&border=A78BFA&ring=7C3AED&fire=A78BFA&currStreakLabel=E9D5FF&sideLabels=E9D5FF&dates=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
+<img width="270" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saniaqamar81-glitch&theme=tokyonight" alt="Top Languages" />
 
 ![Trophy](https://github-trophies.vercel.app/?username=saniaqamar81-glitch&theme=radical&row=1&column=6&margin-w=10)
 
