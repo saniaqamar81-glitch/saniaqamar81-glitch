@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A78BFA,100:E9D5FF&height=220&section=header&text=Sania%20Qamar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Lecturer%20in%20Software%20Engineering%20%7C%20Machine%20Learning%20Researcher&descAlignY=58&descSize=16)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=Lecturer+in+Software+Engineering;Machine+Learning+Researcher;NLP+%7C+Generative+AI+%7C+Data+Mining;Information+Security+Enthusiast)](https://github.com/saniaqamar81-glitch)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=7C3AED&center=true&vCenter=true&width=720&lines=Lecturer+in+Software+Engineering;Machine+Learning+Researcher;NLP+%7C+Generative+AI+%7C+Data+Mining;Information+Security+Researcher)](https://github.com/saniaqamar81-glitch)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/feed/)
 [![Email](https://img.shields.io/badge/Email-saniaqamar81%40gmail.com-A78BFA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saniaqamar81@gmail.com)
@@ -15,20 +15,20 @@
 
 ## 👩‍🏫 About Me
 
-I am a **Lecturer in Software Engineering** at the **University of Management and Technology (UMT), Lahore, Pakistan** (since **2024**), and hold an **MS in Computer Science** from **COMSATS University Islamabad**.
+I serve as a **Lecturer in Software Engineering** at the **University of Management and Technology (UMT), Lahore, Pakistan**, a position I have held since **2024**. I hold an **MS in Computer Science** from **COMSATS University Islamabad** and a **BS in Software Engineering** from the **University of Sargodha**.
 
-My research focuses on **applied machine learning**, with interests in **information security**, **quantum computation**, **NLP**, **generative AI**, and **data mining**. I have co-authored two publications, with three more manuscripts currently under submission.
+My research focuses on **applied machine learning**, with particular interests in **information security**, **quantum computation**, **natural language processing (NLP)**, **generative AI**, and **data mining**. I have co-authored two publications, and three additional manuscripts are currently under submission.
 
-- 🎓 MS Computer Science — COMSATS University Islamabad (CGPA 3.36/4.0)
-- 🎓 BS Software Engineering — University of Sargodha (CGPA 3.26/4.0)
-- 👩‍🏫 Lecturer, Department of Software Engineering — UMT Lahore (since 2024)
-- 📚 Teaching: Digital Logic Design, OOP, Data Structures, Software Engineering
-- 🔬 Research: Applied ML, Information Security, Quantum Computation, Data Mining, NLP, Generative AI
-- 🌱 Currently exploring PhD opportunities in Cyber Science & Engineering
+- 🎓 **MS in Computer Science** — COMSATS University Islamabad
+- 🎓 **BS in Software Engineering** — University of Sargodha
+- 👩‍🏫 **Current Position:** Lecturer, Department of Software Engineering, University of Management and Technology (UMT), Lahore (since 2024)
+- 📚 **Teaching Areas:** Digital Logic Design, Object-Oriented Programming, Data Structures, and Software Engineering
+- 🔬 **Research Interests:** Applied Machine Learning, Information Security, Quantum Computation, Data Mining, Natural Language Processing, and Generative AI
+- 🎯 **Academic Goal:** To pursue doctoral research (PhD) in Cyber Science and Engineering
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 <div align="center">
 
